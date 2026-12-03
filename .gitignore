@@ -1,0 +1,10 @@
+# Local datasets (at any depth)
+data/
+
+# Local editor settings
+.vscode/
+
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
