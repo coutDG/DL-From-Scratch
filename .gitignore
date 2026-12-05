@@ -1,5 +1,8 @@
 # Local datasets (at any depth)
 data/
+cifar_100/
+cifar-100-python/
+cifar-100-python.tar.gz
 
 # Local editor settings
 .vscode/
