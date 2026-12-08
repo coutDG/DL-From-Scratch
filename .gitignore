@@ -4,6 +4,31 @@ cifar_100/
 cifar-100-python/
 cifar-100-python.tar.gz
 
+# Project datasets and generated training data
+AIvsReal_sampled/
+/NeuralNet/Espadas/
+/NeuralNet/chinese_mnist.csv
+datasets/
+
+# Saved models and training checkpoints
+checkpoints/
+best_model_saved/
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.hdf5
+*.keras
+*.onnx
+*.safetensors
+*.pkl
+*.joblib
+
+# Local experiment databases
+*.db
+*.sqlite
+*.sqlite3
+
 # Local editor settings
 .vscode/
 
